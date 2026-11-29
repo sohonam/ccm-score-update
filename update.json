@@ -1,9 +1,9 @@
 {
- "build": 72,
- "version": "0.72",
+ "build": 73,
+ "version": "0.73",
  "date": "2026-11-29",
- "notes": "Antigravity 로그인 화면이 안 나오던 문제 고침: 보이지 않는 로그인 창이 agy의 첫 질문에 답하지 못해 멈춰 있던 것을 고침, 설치한 agy를 앱을 다시 켜도 찾음",
- "url": "ccm-72.ccmpatch",
- "sha256": "041ea62a1b0b5df1309043c464a9304c84f33011a4cffa777d2718716da7aca2",
- "size": 404978
+ "notes": "Antigravity 로그인: 구글 로그인 주소를 온전히 읽고, agy가 직접 연 로그인 화면을 쓰도록 고침",
+ "url": "ccm-73.ccmpatch",
+ "sha256": "388da5411c1b5ca23278019341d749d89a7170ffa13d184b4f24e29b7ca6aeba",
+ "size": 405003
 }
